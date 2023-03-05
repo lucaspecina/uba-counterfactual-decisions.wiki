@@ -10,3 +10,4 @@ Deberia hacerse:
 - investigacion sobre potenciales decisiones para mejorar el puntaje de la prediccion (añadiendole elemento de causalidad)
 - crear herramienta y features para automatizar
 
+
