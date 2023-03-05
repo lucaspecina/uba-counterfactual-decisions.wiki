@@ -1,0 +1,1 @@
+aca va todo el research preliminar
